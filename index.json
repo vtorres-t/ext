@@ -250,13 +250,13 @@
         "name": "Aquellos Que Traducen Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.aquellosquetraducen",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/e61aea8/tachiyomi-es.aquellosquetraducen-v1.6.0.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/2110314/tachiyomi-es.aquellosquetraducen-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/aquellosquetraducen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/e61aea8/tachiyomi-es.aquellosquetraducen-v1.6.0.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/2110314/tachiyomi-es.aquellosquetraducen-v1.6.1.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -418,13 +418,13 @@
         "name": "Catharsis World",
         "packageName": "eu.kanade.tachiyomi.extension.es.catharsisworld",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/441660d/tachiyomi-es.catharsisworld-v1.6.13.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/2110314/tachiyomi-es.catharsisworld-v1.6.14.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/catharsisworld/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/441660d/tachiyomi-es.catharsisworld-v1.6.13.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/2110314/tachiyomi-es.catharsisworld-v1.6.14.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106013",
-        "versionName": "1.6.13",
+        "versionCode": "106014",
+        "versionName": "1.6.14",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1488,27 +1488,6 @@
             "name": "Lmtos",
             "language": "es",
             "homeUrl": "https://lmtos.net"
-          }
-        ]
-      },
-      {
-        "name": "Lolivault",
-        "packageName": "eu.kanade.tachiyomi.extension.es.lolivault",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/7ce2f24/tachiyomi-es.lolivault-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lolivault/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/7ce2f24/tachiyomi-es.lolivault-v1.6.7.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "1420213267345607410",
-            "name": "Lolivault",
-            "language": "es",
-            "homeUrl": "https://lector.lolivault.net"
           }
         ]
       },
