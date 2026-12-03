@@ -418,13 +418,13 @@
         "name": "Catharsis World",
         "packageName": "eu.kanade.tachiyomi.extension.es.catharsisworld",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/2110314/tachiyomi-es.catharsisworld-v1.6.14.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/280182b/tachiyomi-es.catharsisworld-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/catharsisworld/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/2110314/tachiyomi-es.catharsisworld-v1.6.14.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/280182b/tachiyomi-es.catharsisworld-v1.6.15.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106014",
-        "versionName": "1.6.14",
+        "versionCode": "106015",
+        "versionName": "1.6.15",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2297,13 +2297,13 @@
         "name": "Ritto",
         "packageName": "eu.kanade.tachiyomi.extension.es.ritto",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/e61aea8/tachiyomi-es.ritto-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/280182b/tachiyomi-es.ritto-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ritto/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/e61aea8/tachiyomi-es.ritto-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/280182b/tachiyomi-es.ritto-v1.6.2.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2471,13 +2471,13 @@
         "name": "Aedex",
         "packageName": "eu.kanade.tachiyomi.extension.es.templescanesp",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/7ce2f24/tachiyomi-es.templescanesp-v1.6.80.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/280182b/tachiyomi-es.templescanesp-v1.6.81.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/aedex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/7ce2f24/tachiyomi-es.templescanesp-v1.6.80.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/280182b/tachiyomi-es.templescanesp-v1.6.81.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106080",
-        "versionName": "1.6.80",
+        "versionCode": "106081",
+        "versionName": "1.6.81",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
