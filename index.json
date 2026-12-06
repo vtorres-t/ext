@@ -928,20 +928,20 @@
         "name": "HOMOcdrs",
         "packageName": "eu.kanade.tachiyomi.extension.es.homocdrs",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/e61aea8/tachiyomi-es.homocdrs-v1.6.19.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/ce27713/tachiyomi-es.homocdrs-v1.6.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/homocdrs/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/e61aea8/tachiyomi-es.homocdrs-v1.6.19.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/ce27713/tachiyomi-es.homocdrs-v1.6.20.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106019",
-        "versionName": "1.6.19",
+        "versionCode": "106020",
+        "versionName": "1.6.20",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
-            "id": "9152760302020017063",
+            "id": "4240915782000403343",
             "name": "HOMOcdrs",
             "language": "es",
-            "homeUrl": "https://homocdrscan.blogspot.com"
+            "homeUrl": "https://hmcdrscan.site"
           }
         ]
       },
@@ -2338,6 +2338,27 @@
             "name": "Shadow Manga (+18)",
             "language": "es",
             "homeUrl": "https://shademanga.com"
+          }
+        ]
+      },
+      {
+        "name": "Shonen Semanal",
+        "packageName": "eu.kanade.tachiyomi.extension.es.shonensemanal",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/ce27713/tachiyomi-es.shonensemanal-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/shonensemanal/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/ce27713/tachiyomi-es.shonensemanal-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "5653520993306857191",
+            "name": "El Shonen Semanal",
+            "language": "es",
+            "homeUrl": "https://mangas.shonensemanal.cc"
           }
         ]
       },
