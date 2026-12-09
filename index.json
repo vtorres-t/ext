@@ -1495,9 +1495,9 @@
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangacrab-v1.6.27.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/b8fa9eb/tachiyomi-es.mangacrab-v1.6.27.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangacrab/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangacrab-v1.6.27.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/b8fa9eb/tachiyomi-es.mangacrab-v1.6.27.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106027",
@@ -2000,6 +2000,27 @@
         ]
       },
       {
+        "name": "Nora no Fansub",
+        "packageName": "eu.kanade.tachiyomi.extension.es.noranofansub",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/b8fa9eb/tachiyomi-es.noranofansub-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/noranofansub/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/b8fa9eb/tachiyomi-es.noranofansub-v1.6.7.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7799054035626535709",
+            "name": "Nora no Fansub",
+            "language": "es",
+            "homeUrl": "https://www.noranofansub.com"
+          }
+        ]
+      },
+      {
         "name": "Novelas Chafas",
         "packageName": "eu.kanade.tachiyomi.extension.es.novelaschafas",
         "resources": {
@@ -2143,27 +2164,6 @@
             "name": "Plot Twist No Fansub",
             "language": "es",
             "homeUrl": "https://plotnofansub.com"
-          }
-        ]
-      },
-      {
-        "name": "Pzykosis666HFansub",
-        "packageName": "eu.kanade.tachiyomi.extension.es.pzykosis666hfansub",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.pzykosis666hfansub-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/lib-multisrc/foolslide/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.pzykosis666hfansub-v1.6.7.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "6241339222563280170",
-            "name": "Pzykosis666HFansub",
-            "language": "es",
-            "homeUrl": "https://lector.pzykosis666hfansub.com"
           }
         ]
       },
