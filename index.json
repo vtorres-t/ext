@@ -12,9 +12,9 @@
         "name": "Comick (Unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.all.comicklive",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-all.comicklive-v1.6.9.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-all.comicklive-v1.6.9.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/all/comicklive/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-all.comicklive-v1.6.9.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-all.comicklive-v1.6.9.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106009",
@@ -37,9 +37,9 @@
         "name": "nHentai.com (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.all.nhentaicom",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-all.nhentaicom-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-all.nhentaicom-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/all/nhentaicom/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-all.nhentaicom-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-all.nhentaicom-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -166,9 +166,9 @@
         "name": "AKAYA",
         "packageName": "eu.kanade.tachiyomi.extension.es.akaya",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.akaya-v1.6.5.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.akaya-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/akaya/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.akaya-v1.6.5.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.akaya-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -187,9 +187,9 @@
         "name": "AnimeBbg",
         "packageName": "eu.kanade.tachiyomi.extension.es.animebbg",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.animebbg-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.animebbg-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/animebbg/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.animebbg-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.animebbg-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -208,9 +208,9 @@
         "name": "AnzManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.anzmanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.anzmanga-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.anzmanga-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/anzmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.anzmanga-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.anzmanga-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -229,13 +229,13 @@
         "name": "ApollComics",
         "packageName": "eu.kanade.tachiyomi.extension.es.apollcomics",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.apollcomics-v1.6.65.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.apollcomics-v1.6.66.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/apollcomics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.apollcomics-v1.6.65.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.apollcomics-v1.6.66.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -250,9 +250,9 @@
         "name": "Aquellos Que Traducen Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.aquellosquetraducen",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.aquellosquetraducen-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.aquellosquetraducen-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/aquellosquetraducen/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.aquellosquetraducen-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.aquellosquetraducen-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -271,9 +271,9 @@
         "name": "Asia Lotus",
         "packageName": "eu.kanade.tachiyomi.extension.es.asialotus",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.asialotus-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.asialotus-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/asialotus/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.asialotus-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.asialotus-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -292,13 +292,13 @@
         "name": "BarManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.barmanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.barmanga-v1.6.75.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.barmanga-v1.6.76.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/barmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.barmanga-v1.6.75.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.barmanga-v1.6.76.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106075",
-        "versionName": "1.6.75",
+        "versionCode": "106076",
+        "versionName": "1.6.76",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -313,13 +313,13 @@
         "name": "Bega Translation",
         "packageName": "eu.kanade.tachiyomi.extension.es.begatranslation",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.begatranslation-v1.6.65.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.begatranslation-v1.6.66.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/begatranslation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.begatranslation-v1.6.65.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.begatranslation-v1.6.66.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -334,9 +334,9 @@
         "name": "BokugenTranslation",
         "packageName": "eu.kanade.tachiyomi.extension.es.bokugentranslation",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.bokugentranslation-v1.6.21.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.bokugentranslation-v1.6.21.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/bokugentranslation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.bokugentranslation-v1.6.21.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.bokugentranslation-v1.6.21.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106021",
@@ -355,9 +355,9 @@
         "name": "Bymichi Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.bymichiscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.bymichiscan-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.bymichiscan-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/bymichiscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.bymichiscan-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.bymichiscan-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -376,9 +376,9 @@
         "name": "CapibaraTraductor",
         "packageName": "eu.kanade.tachiyomi.extension.es.capibaratraductor",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.capibaratraductor-v1.6.5.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.capibaratraductor-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/capibaratraductor/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.capibaratraductor-v1.6.5.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.capibaratraductor-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -397,9 +397,9 @@
         "name": "Catharsis World",
         "packageName": "eu.kanade.tachiyomi.extension.es.catharsisworld",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.catharsisworld-v1.6.15.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.catharsisworld-v1.6.15.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/catharsisworld/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.catharsisworld-v1.6.15.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.catharsisworld-v1.6.15.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106015",
@@ -418,9 +418,9 @@
         "name": "Catoons",
         "packageName": "eu.kanade.tachiyomi.extension.es.catmanhwas",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.catmanhwas-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.catmanhwas-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/catmanhwas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.catmanhwas-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.catmanhwas-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -439,9 +439,9 @@
         "name": "Celestial Moon",
         "packageName": "eu.kanade.tachiyomi.extension.es.celestialmoon",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.celestialmoon-v1.6.5.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.celestialmoon-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/celestialmoon/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.celestialmoon-v1.6.5.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.celestialmoon-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -460,9 +460,9 @@
         "name": "Cerberus Series",
         "packageName": "eu.kanade.tachiyomi.extension.es.cerberusseries",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.cerberusseries-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.cerberusseries-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/cerberusseries/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.cerberusseries-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.cerberusseries-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -481,9 +481,9 @@
         "name": "ChoChoX",
         "packageName": "eu.kanade.tachiyomi.extension.es.chochox",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.chochox-v1.6.7.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.chochox-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/chochox/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.chochox-v1.6.7.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.chochox-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -502,9 +502,9 @@
         "name": "Code Arc Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.codearc",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.codearc-v1.6.4.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.codearc-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/codearc/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.codearc-v1.6.4.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.codearc-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -523,9 +523,9 @@
         "name": "Colorcito Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.colorcitoscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.colorcitoscan-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.colorcitoscan-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/colorcitoscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.colorcitoscan-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.colorcitoscan-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -550,9 +550,9 @@
         "name": "Comics18",
         "packageName": "eu.kanade.tachiyomi.extension.es.comics18",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.comics18-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.comics18-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/comics18/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.comics18-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.comics18-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -571,9 +571,9 @@
         "name": "Dark Room Fansub",
         "packageName": "eu.kanade.tachiyomi.extension.es.darkroomfansub",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.darkroomfansub-v1.6.21.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.darkroomfansub-v1.6.21.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/darkroomfansub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.darkroomfansub-v1.6.21.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.darkroomfansub-v1.6.21.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106021",
@@ -592,9 +592,9 @@
         "name": "Dat-Gar Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.datgarscanlation",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.datgarscanlation-v1.6.20.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.datgarscanlation-v1.6.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/datgarscanlation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.datgarscanlation-v1.6.20.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.datgarscanlation-v1.6.20.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106020",
@@ -613,9 +613,9 @@
         "name": "DoujinHentai",
         "packageName": "eu.kanade.tachiyomi.extension.es.doujinhentai",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.doujinhentai-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.doujinhentai-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/doujinhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.doujinhentai-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.doujinhentai-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -634,13 +634,13 @@
         "name": "DoujinsHell",
         "packageName": "eu.kanade.tachiyomi.extension.es.doujinshell",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.doujinshell-v1.6.63.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.doujinshell-v1.6.64.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/doujinshell/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.doujinshell-v1.6.63.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.doujinshell-v1.6.64.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106063",
-        "versionName": "1.6.63",
+        "versionCode": "106064",
+        "versionName": "1.6.64",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -655,13 +655,13 @@
         "name": "DragonTranslation.org",
         "packageName": "eu.kanade.tachiyomi.extension.es.dragontranslationorg",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.dragontranslationorg-v1.6.70.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.dragontranslationorg-v1.6.71.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/dragontranslationorg/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.dragontranslationorg-v1.6.70.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.dragontranslationorg-v1.6.71.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
+        "versionCode": "106071",
+        "versionName": "1.6.71",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -673,33 +673,12 @@
         ]
       },
       {
-        "name": "Dynasty",
-        "packageName": "eu.kanade.tachiyomi.extension.es.dynasty",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.dynasty-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/dynasty/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.dynasty-v1.6.2.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "1788469981763672104",
-            "name": "Dynasty",
-            "language": "es",
-            "homeUrl": "https://manhuako.net"
-          }
-        ]
-      },
-      {
         "name": "El Vosque",
         "packageName": "eu.kanade.tachiyomi.extension.es.elvosque",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.elvosque-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.elvosque-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/elvosque/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.elvosque-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.elvosque-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -718,9 +697,9 @@
         "name": "Emperor Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.emperorscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.emperorscan-v1.6.75.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.emperorscan-v1.6.75.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/emperorscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.emperorscan-v1.6.75.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.emperorscan-v1.6.75.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106075",
@@ -739,9 +718,9 @@
         "name": "EnchiladaScan",
         "packageName": "eu.kanade.tachiyomi.extension.es.enchiladascan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.enchiladascan-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.enchiladascan-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/enchiladascan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.enchiladascan-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.enchiladascan-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -760,9 +739,9 @@
         "name": "EternalMangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.eternalmangas",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.eternalmangas-v1.6.32.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.eternalmangas-v1.6.32.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/eternalmangas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.eternalmangas-v1.6.32.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.eternalmangas-v1.6.32.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106032",
@@ -781,9 +760,9 @@
         "name": "FokaScans",
         "packageName": "eu.kanade.tachiyomi.extension.es.fokascans",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.fokascans-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.fokascans-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/fokascans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.fokascans-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.fokascans-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -802,9 +781,9 @@
         "name": "Gcomics",
         "packageName": "eu.kanade.tachiyomi.extension.es.gcomics",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.gcomics-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.gcomics-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/gcomics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.gcomics-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.gcomics-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -823,13 +802,13 @@
         "name": "Hades no Fansub",
         "packageName": "eu.kanade.tachiyomi.extension.es.hadesnofansub",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.hadesnofansub-v1.6.67.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.hadesnofansub-v1.6.68.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/hadesnofansub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.hadesnofansub-v1.6.67.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.hadesnofansub-v1.6.68.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106067",
-        "versionName": "1.6.67",
+        "versionCode": "106068",
+        "versionName": "1.6.68",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -844,9 +823,9 @@
         "name": "HeavenManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.heavenmanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.heavenmanga-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.heavenmanga-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/heavenmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.heavenmanga-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.heavenmanga-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -865,9 +844,9 @@
         "name": "HentaiMode",
         "packageName": "eu.kanade.tachiyomi.extension.es.hentaimode",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.hentaimode-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.hentaimode-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/hentaimode/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.hentaimode-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.hentaimode-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -886,9 +865,9 @@
         "name": "Hibon BL Scanlation",
         "packageName": "eu.kanade.tachiyomi.extension.es.hibonblscanlation",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.hibonblscanlation-v1.6.20.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.hibonblscanlation-v1.6.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/hibonblscanlation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.hibonblscanlation-v1.6.20.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.hibonblscanlation-v1.6.20.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106020",
@@ -907,9 +886,9 @@
         "name": "HManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.hmanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.hmanga-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.hmanga-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/hmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.hmanga-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.hmanga-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -928,9 +907,9 @@
         "name": "HOMOcdrs",
         "packageName": "eu.kanade.tachiyomi.extension.es.homocdrs",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.homocdrs-v1.6.20.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.homocdrs-v1.6.20.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/homocdrs/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.homocdrs-v1.6.20.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.homocdrs-v1.6.20.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106020",
@@ -949,13 +928,13 @@
         "name": "House Of Otakus",
         "packageName": "eu.kanade.tachiyomi.extension.es.houseofotakus",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.houseofotakus-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.houseofotakus-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/houseofotakus/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.houseofotakus-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.houseofotakus-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -970,9 +949,9 @@
         "name": "Ichijou Translations",
         "packageName": "eu.kanade.tachiyomi.extension.es.ichijou",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ichijou-v1.6.0.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ichijou-v1.6.0.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ichijou/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ichijou-v1.6.0.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ichijou-v1.6.0.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106000",
@@ -991,9 +970,9 @@
         "name": "Ikuhentai",
         "packageName": "eu.kanade.tachiyomi.extension.es.ikuhentai",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ikuhentai-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ikuhentai-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ikuhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ikuhentai-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ikuhentai-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -1009,33 +988,12 @@
         ]
       },
       {
-        "name": "InfraFandub",
-        "packageName": "eu.kanade.tachiyomi.extension.es.infrafandub",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.infrafandub-v1.6.66.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/infrafandub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.infrafandub-v1.6.66.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106066",
-        "versionName": "1.6.66",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "5594696691862732725",
-            "name": "InfraFandub",
-            "language": "es",
-            "homeUrl": "https://infrafandub.com"
-          }
-        ]
-      },
-      {
         "name": "InManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.inmanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.inmanga-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.inmanga-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/inmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.inmanga-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.inmanga-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -1054,13 +1012,13 @@
         "name": "Inmortal Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.inmortalscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.inmortalscan-v1.6.67.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.inmortalscan-v1.6.68.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/inmortalscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.inmortalscan-v1.6.67.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.inmortalscan-v1.6.68.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106067",
-        "versionName": "1.6.67",
+        "versionCode": "106068",
+        "versionName": "1.6.68",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1075,13 +1033,13 @@
         "name": "Inventario Oculto",
         "packageName": "eu.kanade.tachiyomi.extension.es.inventariooculto",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.inventariooculto-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.inventariooculto-v1.6.64.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/inventariooculto/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.inventariooculto-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.inventariooculto-v1.6.64.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106064",
+        "versionName": "1.6.64",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1096,9 +1054,9 @@
         "name": "JabraScan",
         "packageName": "eu.kanade.tachiyomi.extension.es.jabrascan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.jabrascan-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.jabrascan-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/jabrascan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.jabrascan-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.jabrascan-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -1117,9 +1075,9 @@
         "name": "Jeaz Scans",
         "packageName": "eu.kanade.tachiyomi.extension.es.jeazscans",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.jeazscans-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.jeazscans-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/jeazscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.jeazscans-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.jeazscans-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1138,9 +1096,9 @@
         "name": "JenTranslation",
         "packageName": "eu.kanade.tachiyomi.extension.es.jentranslation",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.jentranslation-v1.6.19.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.jentranslation-v1.6.19.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/jentranslation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.jentranslation-v1.6.19.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.jentranslation-v1.6.19.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106019",
@@ -1159,13 +1117,13 @@
         "name": "Kazoku Den",
         "packageName": "eu.kanade.tachiyomi.extension.es.kazokuden",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.kazokuden-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.kazokuden-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/kazokuden/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.kazokuden-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.kazokuden-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1180,9 +1138,9 @@
         "name": "Kokkokutei Scan KT",
         "packageName": "eu.kanade.tachiyomi.extension.es.kokkokuteiscankt",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.kokkokuteiscankt-v1.6.19.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.kokkokuteiscankt-v1.6.19.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/kokkokuteiscankt/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.kokkokuteiscankt-v1.6.19.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.kokkokuteiscankt-v1.6.19.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106019",
@@ -1201,13 +1159,13 @@
         "name": "Komiwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.komiwa",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.komiwa-v1.6.7.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.komiwa-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/komiwa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.komiwa-v1.6.7.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.komiwa-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1222,9 +1180,9 @@
         "name": "Kumanga",
         "packageName": "eu.kanade.tachiyomi.extension.es.kumanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.kumanga-v1.6.6.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.kumanga-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/kumanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.kumanga-v1.6.6.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.kumanga-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -1243,9 +1201,9 @@
         "name": "Lector Asteria",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectorasteria",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectorasteria-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectorasteria-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lectorasteria/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectorasteria-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectorasteria-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -1264,9 +1222,9 @@
         "name": "LectorJPG",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectorjpg",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectorjpg-v1.6.51.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectorjpg-v1.6.51.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lectorjpg/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectorjpg-v1.6.51.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectorjpg-v1.6.51.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106051",
@@ -1285,9 +1243,9 @@
         "name": "LectorManga.lat",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectormangalat",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectormangalat-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectormangalat-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lectormangalat/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectormangalat-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectormangalat-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1306,9 +1264,9 @@
         "name": "MangoLibreria",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectormonline",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectormonline-v1.6.6.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectormonline-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lectormonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectormonline-v1.6.6.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectormonline-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -1327,9 +1285,9 @@
         "name": "LectorTmo.online (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectortmoonlineunoriginal",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectortmoonlineunoriginal-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectortmoonlineunoriginal-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lectortmoonlineunoriginal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectortmoonlineunoriginal-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectortmoonlineunoriginal-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1348,9 +1306,9 @@
         "name": "LectorTMO (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectortmounoriginal",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectortmounoriginal-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectortmounoriginal-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lectortmounoriginal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectortmounoriginal-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectortmounoriginal-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1369,9 +1327,9 @@
         "name": "LectorXD",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectorxd",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectorxd-v1.6.6.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectorxd-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lectorxd/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lectorxd-v1.6.6.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lectorxd-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -1390,9 +1348,9 @@
         "name": "LeerCapitulo",
         "packageName": "eu.kanade.tachiyomi.extension.es.leercapitulo",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.leercapitulo-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.leercapitulo-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/leercapitulo/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.leercapitulo-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.leercapitulo-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1411,9 +1369,9 @@
         "name": "LeerMangaEsp",
         "packageName": "eu.kanade.tachiyomi.extension.es.leermangaesp",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.leermangaesp-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.leermangaesp-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/leermangaesp/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.leermangaesp-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.leermangaesp-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1432,9 +1390,9 @@
         "name": "LeerManhwas",
         "packageName": "eu.kanade.tachiyomi.extension.es.leermanhwas",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.leermanhwas-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.leermanhwas-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/leermanhwas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.leermanhwas-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.leermanhwas-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -1453,9 +1411,9 @@
         "name": "lHentai (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.lhentaiunoriginal",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lhentaiunoriginal-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lhentaiunoriginal-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lhentaiunoriginal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lhentaiunoriginal-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lhentaiunoriginal-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1474,9 +1432,9 @@
         "name": "Lmtos",
         "packageName": "eu.kanade.tachiyomi.extension.es.lmtoonline",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lmtoonline-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lmtoonline-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lmtoonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.lmtoonline-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.lmtoonline-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -1495,9 +1453,9 @@
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/b8fa9eb/tachiyomi-es.mangacrab-v1.6.27.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangacrab-v1.6.27.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangacrab/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/b8fa9eb/tachiyomi-es.mangacrab-v1.6.27.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangacrab-v1.6.27.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106027",
@@ -1516,9 +1474,9 @@
         "name": "MangaKo",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangako",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangako-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangako-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangako/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangako-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangako-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1534,33 +1492,12 @@
         ]
       },
       {
-        "name": "MangaOni",
-        "packageName": "eu.kanade.tachiyomi.extension.es.mangamx",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangamx-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangamx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangamx-v1.6.1.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "2202687009511923782",
-            "name": "MangaOni",
-            "language": "es",
-            "homeUrl": "https://manga-oni.com"
-          }
-        ]
-      },
-      {
         "name": "Manga Mukai",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangashiina",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangashiina-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangashiina-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangashiina/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangashiina-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangashiina-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -1579,9 +1516,9 @@
         "name": "Mangas.in",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangasin",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangasin-v1.6.6.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangasin-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangasin/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangasin-v1.6.6.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangasin-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -1600,13 +1537,13 @@
         "name": "Mangas No Sekai",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangasnosekai",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangasnosekai-v1.6.83.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangasnosekai-v1.6.84.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangasnosekai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangasnosekai-v1.6.83.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangasnosekai-v1.6.84.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106083",
-        "versionName": "1.6.83",
+        "versionCode": "106084",
+        "versionName": "1.6.84",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1621,9 +1558,9 @@
         "name": "Manga TV",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangatv",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangatv-v1.6.7.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangatv-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangatv/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangatv-v1.6.7.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangatv-v1.6.7.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106007",
@@ -1642,9 +1579,9 @@
         "name": "MangaVault",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangavault",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangavault-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangavault-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangavault/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mangavault-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mangavault-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -1663,13 +1600,13 @@
         "name": "Manhwa-Latino",
         "packageName": "eu.kanade.tachiyomi.extension.es.manhwalatino",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.manhwalatino-v1.6.73.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.manhwalatino-v1.6.74.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/manhwalatino/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.manhwalatino-v1.6.73.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.manhwalatino-v1.6.74.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106073",
-        "versionName": "1.6.73",
+        "versionCode": "106074",
+        "versionName": "1.6.74",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1688,9 +1625,9 @@
         "name": "ManhwaOnline",
         "packageName": "eu.kanade.tachiyomi.extension.es.manhwaonline",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.manhwaonline-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.manhwaonline-v1.6.62.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/manhwaonline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.manhwaonline-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.manhwaonline-v1.6.62.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106062",
@@ -1709,9 +1646,9 @@
         "name": "ManhwaShot",
         "packageName": "eu.kanade.tachiyomi.extension.es.manhwashot",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.manhwashot-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.manhwashot-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/manhwashot/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.manhwashot-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.manhwashot-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -1730,9 +1667,9 @@
         "name": "ManhwaWeb",
         "packageName": "eu.kanade.tachiyomi.extension.es.manhwaweb",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.manhwaweb-v1.6.17.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.manhwaweb-v1.6.17.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/manhwaweb/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.manhwaweb-v1.6.17.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.manhwaweb-v1.6.17.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106017",
@@ -1748,37 +1685,16 @@
         ]
       },
       {
-        "name": "Mantraz Scan",
-        "packageName": "eu.kanade.tachiyomi.extension.es.mantrazscan",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mantrazscan-v1.6.60.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mantrazscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mantrazscan-v1.6.60.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106060",
-        "versionName": "1.6.60",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "7172992930543738693",
-            "name": "Mantraz Scan",
-            "language": "es",
-            "homeUrl": "https://mantrazscanss.lat"
-          }
-        ]
-      },
-      {
         "name": "Marmota",
         "packageName": "eu.kanade.tachiyomi.extension.es.marmota",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.marmota-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.marmota-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/marmota/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.marmota-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.marmota-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1793,9 +1709,9 @@
         "name": "MegaBanana",
         "packageName": "eu.kanade.tachiyomi.extension.es.megabanana",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.megabanana-v1.6.0.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.megabanana-v1.6.0.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/megabanana/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.megabanana-v1.6.0.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.megabanana-v1.6.0.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106000",
@@ -1814,9 +1730,9 @@
         "name": "Melapela Comics",
         "packageName": "eu.kanade.tachiyomi.extension.es.melapelacomics",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.melapelacomics-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.melapelacomics-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/melapelacomics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.melapelacomics-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.melapelacomics-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1835,9 +1751,9 @@
         "name": "Menudo-Fansub",
         "packageName": "eu.kanade.tachiyomi.extension.es.menudofansub",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.menudofansub-v1.6.8.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.menudofansub-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/menudofansub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.menudofansub-v1.6.8.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.menudofansub-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -1856,9 +1772,9 @@
         "name": "MHScans",
         "packageName": "eu.kanade.tachiyomi.extension.es.mhscans",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mhscans-v1.6.72.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mhscans-v1.6.72.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mhscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mhscans-v1.6.72.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mhscans-v1.6.72.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106072",
@@ -1877,9 +1793,9 @@
         "name": "Minus Creators",
         "packageName": "eu.kanade.tachiyomi.extension.es.minuscreators",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.minuscreators-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.minuscreators-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/minuscreators/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.minuscreators-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.minuscreators-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -1898,13 +1814,13 @@
         "name": "Monopoly Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.monopolyscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.monopolyscan-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.monopolyscan-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/monopolyscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.monopolyscan-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.monopolyscan-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -1919,13 +1835,13 @@
         "name": "Mundo Manhwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.mundomanhwa",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mundomanhwa-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mundomanhwa-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mundomanhwa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.mundomanhwa-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.mundomanhwa-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -1940,9 +1856,9 @@
         "name": "Rncalation",
         "packageName": "eu.kanade.tachiyomi.extension.es.nartag",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.nartag-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.nartag-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/nartag/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.nartag-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.nartag-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -1961,9 +1877,9 @@
         "name": "NekoScans",
         "packageName": "eu.kanade.tachiyomi.extension.es.nekoscans",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.nekoscans-v1.6.10.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.nekoscans-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/nekoscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.nekoscans-v1.6.10.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.nekoscans-v1.6.10.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106010",
@@ -1982,9 +1898,9 @@
         "name": "NexusScanlation",
         "packageName": "eu.kanade.tachiyomi.extension.es.nexusscanlation",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.nexusscanlation-v1.6.8.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.nexusscanlation-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/nexusscanlation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.nexusscanlation-v1.6.8.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.nexusscanlation-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -2000,33 +1916,12 @@
         ]
       },
       {
-        "name": "Nora no Fansub",
-        "packageName": "eu.kanade.tachiyomi.extension.es.noranofansub",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/b8fa9eb/tachiyomi-es.noranofansub-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/noranofansub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/b8fa9eb/tachiyomi-es.noranofansub-v1.6.7.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "7799054035626535709",
-            "name": "Nora no Fansub",
-            "language": "es",
-            "homeUrl": "https://www.noranofansub.com"
-          }
-        ]
-      },
-      {
         "name": "Novelas Chafas",
         "packageName": "eu.kanade.tachiyomi.extension.es.novelaschafas",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.novelaschafas-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.novelaschafas-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/novelaschafas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.novelaschafas-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.novelaschafas-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2045,9 +1940,9 @@
         "name": "Olympus Scanlation",
         "packageName": "eu.kanade.tachiyomi.extension.es.olympusscanlation",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.olympusscanlation-v1.6.5.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.olympusscanlation-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/olympusscanlation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.olympusscanlation-v1.6.5.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.olympusscanlation-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -2066,9 +1961,9 @@
         "name": "Omniscient Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.omniscientscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.omniscientscan-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.omniscientscan-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/omniscientscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.omniscientscan-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.omniscientscan-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2087,9 +1982,9 @@
         "name": "ONF MANGAS",
         "packageName": "eu.kanade.tachiyomi.extension.es.onfmangas",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.onfmangas-v1.6.12.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.onfmangas-v1.6.12.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/onfmangas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.onfmangas-v1.6.12.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.onfmangas-v1.6.12.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106012",
@@ -2108,9 +2003,9 @@
         "name": "OrckuMangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.orckumangas",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.orckumangas-v1.6.6.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.orckumangas-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/orckumangas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.orckumangas-v1.6.6.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.orckumangas-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -2129,9 +2024,9 @@
         "name": "Platinum Lily Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.platinumlilyscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.platinumlilyscan-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.platinumlilyscan-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/platinumlilyscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.platinumlilyscan-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.platinumlilyscan-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2150,9 +2045,9 @@
         "name": "Plot Twist No Fansub",
         "packageName": "eu.kanade.tachiyomi.extension.es.plottwistnofansub",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.plottwistnofansub-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.plottwistnofansub-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/plottwistnofansub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.plottwistnofansub-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.plottwistnofansub-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2168,16 +2063,37 @@
         ]
       },
       {
+        "name": "Pzykosis666HFansub",
+        "packageName": "eu.kanade.tachiyomi.extension.es.pzykosis666hfansub",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.pzykosis666hfansub-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/lib-multisrc/foolslide/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.pzykosis666hfansub-v1.6.7.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6241339222563280170",
+            "name": "Pzykosis666HFansub",
+            "language": "es",
+            "homeUrl": "https://lector.pzykosis666hfansub.com"
+          }
+        ]
+      },
+      {
         "name": "Ragnarok Scanlation",
         "packageName": "eu.kanade.tachiyomi.extension.es.ragnarokscanlation",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ragnarokscanlation-v1.6.65.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ragnarokscanlation-v1.6.66.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ragnarokscanlation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ragnarokscanlation-v1.6.65.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ragnarokscanlation-v1.6.66.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2192,9 +2108,9 @@
         "name": "Ragna Scans",
         "packageName": "eu.kanade.tachiyomi.extension.es.ragnascans",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ragnascans-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ragnascans-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ragnascans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ragnascans-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ragnascans-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2213,9 +2129,9 @@
         "name": "Rakuen Translations",
         "packageName": "eu.kanade.tachiyomi.extension.es.rakuentranslations",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.rakuentranslations-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.rakuentranslations-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/rakuentranslations/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.rakuentranslations-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.rakuentranslations-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2234,9 +2150,9 @@
         "name": "Ranoa",
         "packageName": "eu.kanade.tachiyomi.extension.es.ranoa",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ranoa-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ranoa-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ranoa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ranoa-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ranoa-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2255,9 +2171,9 @@
         "name": "RavenManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.ravenmanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ravenmanga-v1.6.8.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ravenmanga-v1.6.8.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ravenmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ravenmanga-v1.6.8.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ravenmanga-v1.6.8.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106008",
@@ -2276,9 +2192,9 @@
         "name": "Reizu Comics",
         "packageName": "eu.kanade.tachiyomi.extension.es.reizucomics",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.reizucomics-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.reizucomics-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/reizucomics/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.reizucomics-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.reizucomics-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2297,13 +2213,13 @@
         "name": "RichtoScan",
         "packageName": "eu.kanade.tachiyomi.extension.es.richtoscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.richtoscan-v1.6.68.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.richtoscan-v1.6.69.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/lib-multisrc/madara/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.richtoscan-v1.6.68.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.richtoscan-v1.6.69.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106068",
-        "versionName": "1.6.68",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2318,9 +2234,9 @@
         "name": "Ritto",
         "packageName": "eu.kanade.tachiyomi.extension.es.ritto",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ritto-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ritto-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ritto/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.ritto-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.ritto-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2339,9 +2255,9 @@
         "name": "Shadow Manga",
         "packageName": "eu.kanade.tachiyomi.extension.es.shadowmanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.shadowmanga-v1.6.6.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.shadowmanga-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/shadowmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.shadowmanga-v1.6.6.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.shadowmanga-v1.6.6.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106006",
@@ -2363,33 +2279,12 @@
         ]
       },
       {
-        "name": "Shonen Semanal",
-        "packageName": "eu.kanade.tachiyomi.extension.es.shonensemanal",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.shonensemanal-v1.6.0.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/shonensemanal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.shonensemanal-v1.6.0.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "5653520993306857191",
-            "name": "El Shonen Semanal",
-            "language": "es",
-            "homeUrl": "https://mangas.shonensemanal.cc"
-          }
-        ]
-      },
-      {
         "name": "Sinergia sin control",
         "packageName": "eu.kanade.tachiyomi.extension.es.sinergiasincontrol",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.sinergiasincontrol-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.sinergiasincontrol-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/sinergiasincontrol/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.sinergiasincontrol-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.sinergiasincontrol-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2408,9 +2303,9 @@
         "name": "SkyMangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.skymangas",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.skymangas-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.skymangas-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/skymangas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.skymangas-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.skymangas-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
@@ -2429,9 +2324,9 @@
         "name": "Spicy Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.spicyscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.spicyscan-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.spicyscan-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/spicyscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.spicyscan-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.spicyscan-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2450,9 +2345,9 @@
         "name": "SpnManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.spnmanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.spnmanga-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.spnmanga-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/spnmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.spnmanga-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.spnmanga-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2471,9 +2366,9 @@
         "name": "Submanhwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.submanhwa",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.submanhwa-v1.6.5.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.submanhwa-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/submanhwa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.submanhwa-v1.6.5.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.submanhwa-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -2492,13 +2387,13 @@
         "name": "Taurus Fansub",
         "packageName": "eu.kanade.tachiyomi.extension.es.taurusfansub",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.taurusfansub-v1.6.73.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.taurusfansub-v1.6.74.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/taurusfansub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.taurusfansub-v1.6.73.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.taurusfansub-v1.6.74.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106073",
-        "versionName": "1.6.73",
+        "versionCode": "106074",
+        "versionName": "1.6.74",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2513,9 +2408,9 @@
         "name": "Aedex",
         "packageName": "eu.kanade.tachiyomi.extension.es.templescanesp",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.templescanesp-v1.6.81.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.templescanesp-v1.6.81.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/aedex/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.templescanesp-v1.6.81.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.templescanesp-v1.6.81.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106081",
@@ -2534,9 +2429,9 @@
         "name": "Falco Scan",
         "packageName": "eu.kanade.tachiyomi.extension.es.tenkaiscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.tenkaiscan-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.tenkaiscan-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/tenkaiscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.tenkaiscan-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.tenkaiscan-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2555,9 +2450,9 @@
         "name": "TMOHentai (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.tmohentaiunoriginal",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.tmohentaiunoriginal-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.tmohentaiunoriginal-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/tmohentaiunoriginal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.tmohentaiunoriginal-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.tmohentaiunoriginal-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2576,9 +2471,9 @@
         "name": "TmoManhwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.tmomanhwa",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.tmomanhwa-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.tmomanhwa-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/tmomanhwa/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.tmomanhwa-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.tmomanhwa-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2597,13 +2492,13 @@
         "name": "Toon-es",
         "packageName": "eu.kanade.tachiyomi.extension.es.toones",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.toones-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.toones-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/toones/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.toones-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.toones-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -2618,13 +2513,13 @@
         "name": "TopComicPorno",
         "packageName": "eu.kanade.tachiyomi.extension.es.topcomicporno",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.topcomicporno-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.topcomicporno-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/topcomicporno/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.topcomicporno-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.topcomicporno-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -2639,13 +2534,13 @@
         "name": "TopComicPorno.net",
         "packageName": "eu.kanade.tachiyomi.extension.es.topcomicpornonet",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.topcomicpornonet-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.topcomicpornonet-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/topcomicpornonet/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.topcomicpornonet-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.topcomicpornonet-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -2660,9 +2555,9 @@
         "name": "Traducciones Moonlight",
         "packageName": "eu.kanade.tachiyomi.extension.es.traduccionesmoonlight",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.traduccionesmoonlight-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.traduccionesmoonlight-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/traduccionesmoonlight/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.traduccionesmoonlight-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.traduccionesmoonlight-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2681,9 +2576,9 @@
         "name": "Uchuujin Projects",
         "packageName": "eu.kanade.tachiyomi.extension.es.uchuujinprojects",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.uchuujinprojects-v1.6.5.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.uchuujinprojects-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/uchuujinprojects/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.uchuujinprojects-v1.6.5.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.uchuujinprojects-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -2702,9 +2597,9 @@
         "name": "UnderTranslations",
         "packageName": "eu.kanade.tachiyomi.extension.es.undertranslations",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.undertranslations-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.undertranslations-v1.6.2.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/undertranslations/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.undertranslations-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.undertranslations-v1.6.2.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106002",
@@ -2723,9 +2618,9 @@
         "name": "VCPVMP",
         "packageName": "eu.kanade.tachiyomi.extension.es.vcpvmp",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.vcpvmp-v1.6.10.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.vcpvmp-v1.6.10.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/vcpvmp/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.vcpvmp-v1.6.10.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.vcpvmp-v1.6.10.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106010",
@@ -2750,13 +2645,13 @@
         "name": "Ver Manhwas",
         "packageName": "eu.kanade.tachiyomi.extension.es.vermanhwas",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.vermanhwas-v1.6.64.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.vermanhwas-v1.6.65.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/vermanhwas/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.vermanhwas-v1.6.64.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.vermanhwas-v1.6.65.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106064",
-        "versionName": "1.6.64",
+        "versionCode": "106065",
+        "versionName": "1.6.65",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -2771,9 +2666,9 @@
         "name": "VisorManga (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.visormangaunoriginal",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.visormangaunoriginal-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.visormangaunoriginal-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/visormangaunoriginal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.visormangaunoriginal-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.visormangaunoriginal-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
@@ -2792,9 +2687,9 @@
         "name": "Yupmanga",
         "packageName": "eu.kanade.tachiyomi.extension.es.yupmanga",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.yupmanga-v1.6.4.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.yupmanga-v1.6.4.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/yupmanga/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.yupmanga-v1.6.4.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.yupmanga-v1.6.4.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106004",
@@ -2813,13 +2708,13 @@
         "name": "Yuri-Online",
         "packageName": "eu.kanade.tachiyomi.extension.es.yurionline",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.yurionline-v1.6.62.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.yurionline-v1.6.63.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/yurionline/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.yurionline-v1.6.62.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.yurionline-v1.6.63.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106062",
-        "versionName": "1.6.62",
+        "versionCode": "106063",
+        "versionName": "1.6.63",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -2834,9 +2729,9 @@
         "name": "ZonaTMO.org (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.zonatmoorgunoriginal",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.zonatmoorgunoriginal-v1.6.5.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.zonatmoorgunoriginal-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/zonatmoorgunoriginal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.zonatmoorgunoriginal-v1.6.5.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.zonatmoorgunoriginal-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
@@ -2855,9 +2750,9 @@
         "name": "Zonatmo.to (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.zonatmoto",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.zonatmoto-v1.6.3.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.zonatmoto-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/zonatmoto/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f66a04a/tachiyomi-es.zonatmoto-v1.6.3.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/86c03a9/tachiyomi-es.zonatmoto-v1.6.3.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106003",
