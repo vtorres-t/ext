@@ -655,9 +655,9 @@
         "name": "DragonTranslation.org",
         "packageName": "eu.kanade.tachiyomi.extension.es.dragontranslationorg",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/684683a/tachiyomi-es.dragontranslationorg-v1.6.72.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/9228942/tachiyomi-es.dragontranslationorg-v1.6.72.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/dragontranslationorg/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/684683a/tachiyomi-es.dragontranslationorg-v1.6.72.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/9228942/tachiyomi-es.dragontranslationorg-v1.6.72.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106072",
@@ -802,9 +802,9 @@
         "name": "Hades no Fansub",
         "packageName": "eu.kanade.tachiyomi.extension.es.hadesnofansub",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/684683a/tachiyomi-es.hadesnofansub-v1.6.69.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/9228942/tachiyomi-es.hadesnofansub-v1.6.69.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/hadesnofansub/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/684683a/tachiyomi-es.hadesnofansub-v1.6.69.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/9228942/tachiyomi-es.hadesnofansub-v1.6.69.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106069",
@@ -1495,9 +1495,9 @@
         "name": "MangaOni",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangamx",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/7fdfdf2/tachiyomi-es.mangamx-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/9228942/tachiyomi-es.mangamx-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangamx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/7fdfdf2/tachiyomi-es.mangamx-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/9228942/tachiyomi-es.mangamx-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
