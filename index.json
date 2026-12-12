@@ -2234,9 +2234,9 @@
         "name": "RichtoScan",
         "packageName": "eu.kanade.tachiyomi.extension.es.richtoscan",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/e6e2b91/tachiyomi-es.richtoscan-v1.6.70.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/801fb06/tachiyomi-es.richtoscan-v1.6.70.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/lib-multisrc/madara/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/e6e2b91/tachiyomi-es.richtoscan-v1.6.70.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/801fb06/tachiyomi-es.richtoscan-v1.6.70.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106070",
