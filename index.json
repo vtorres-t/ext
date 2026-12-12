@@ -1495,9 +1495,9 @@
         "name": "MangaOni",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangamx",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/9228942/tachiyomi-es.mangamx-v1.6.1.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/9ee257c/tachiyomi-es.mangamx-v1.6.1.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangamx/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/9228942/tachiyomi-es.mangamx-v1.6.1.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/9ee257c/tachiyomi-es.mangamx-v1.6.1.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106001",
