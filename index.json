@@ -1030,27 +1030,6 @@
         ]
       },
       {
-        "name": "Inmortal Scan",
-        "packageName": "eu.kanade.tachiyomi.extension.es.inmortalscan",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.inmortalscan-v1.6.70.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/inmortalscan/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.inmortalscan-v1.6.70.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106070",
-        "versionName": "1.6.70",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "8879875375160764811",
-            "name": "Inmortal Scan",
-            "language": "es",
-            "homeUrl": "https://scan-inmortal.com"
-          }
-        ]
-      },
-      {
         "name": "Inventario Oculto",
         "packageName": "eu.kanade.tachiyomi.extension.es.inventariooculto",
         "resources": {
@@ -1471,27 +1450,6 @@
         ]
       },
       {
-        "name": "Lolivault",
-        "packageName": "eu.kanade.tachiyomi.extension.es.lolivault",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.lolivault-v1.6.7.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lolivault/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.lolivault-v1.6.7.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106007",
-        "versionName": "1.6.7",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "1420213267345607410",
-            "name": "Lolivault",
-            "language": "es",
-            "homeUrl": "https://lector.lolivault.net"
-          }
-        ]
-      },
-      {
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
@@ -1835,9 +1793,9 @@
         "name": "MHScans",
         "packageName": "eu.kanade.tachiyomi.extension.es.mhscans",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.mhscans-v1.6.72.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/a15132d/tachiyomi-es.mhscans-v1.6.72.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mhscans/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.mhscans-v1.6.72.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/a15132d/tachiyomi-es.mhscans-v1.6.72.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106072",
@@ -2317,27 +2275,6 @@
             "name": "Shadow Manga (+18)",
             "language": "es",
             "homeUrl": "https://shademanga.com"
-          }
-        ]
-      },
-      {
-        "name": "Shonen Semanal",
-        "packageName": "eu.kanade.tachiyomi.extension.es.shonensemanal",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.shonensemanal-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/shonensemanal/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.shonensemanal-v1.6.1.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "5653520993306857191",
-            "name": "El Shonen Semanal",
-            "language": "es",
-            "homeUrl": "https://mangas.shonensemanal.cc"
           }
         ]
       },
