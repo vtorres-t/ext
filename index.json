@@ -673,6 +673,27 @@
         ]
       },
       {
+        "name": "EchoManga",
+        "packageName": "eu.kanade.tachiyomi.extension.es.echomanga",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/2e7fea5/tachiyomi-es.echomanga-v1.6.1.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/echomanga/res/mipmap-xhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/2e7fea5/tachiyomi-es.echomanga-v1.6.1.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106001",
+        "versionName": "1.6.1",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "4332382897675987693",
+            "name": "EchoManga",
+            "language": "es",
+            "homeUrl": "https://echomanga.net"
+          }
+        ]
+      },
+      {
         "name": "El Vosque",
         "packageName": "eu.kanade.tachiyomi.extension.es.elvosque",
         "resources": {
@@ -1646,13 +1667,13 @@
         "name": "ManhwaShot",
         "packageName": "eu.kanade.tachiyomi.extension.es.manhwashot",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/e6e2b91/tachiyomi-es.manhwashot-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/2e7fea5/tachiyomi-es.manhwashot-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/manhwashot/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/e6e2b91/tachiyomi-es.manhwashot-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/2e7fea5/tachiyomi-es.manhwashot-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
