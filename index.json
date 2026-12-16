@@ -1940,9 +1940,9 @@
         "name": "Olympus Scanlation",
         "packageName": "eu.kanade.tachiyomi.extension.es.olympusscanlation",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.olympusscanlation-v1.6.5.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/618d82d/tachiyomi-es.olympusscanlation-v1.6.5.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/olympusscanlation/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/a766e8f/tachiyomi-es.olympusscanlation-v1.6.5.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/618d82d/tachiyomi-es.olympusscanlation-v1.6.5.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106005",
