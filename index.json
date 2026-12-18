@@ -2534,13 +2534,13 @@
         "name": "TopComicPorno",
         "packageName": "eu.kanade.tachiyomi.extension.es.topcomicporno",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.topcomicporno-v1.6.65.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/260697f/tachiyomi-es.topcomicporno-v1.6.66.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/topcomicporno/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.topcomicporno-v1.6.65.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/260697f/tachiyomi-es.topcomicporno-v1.6.66.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
