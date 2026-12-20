@@ -1285,13 +1285,13 @@
         "name": "MangoLibreria",
         "packageName": "eu.kanade.tachiyomi.extension.es.lectormonline",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.lectormonline-v1.6.6.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/93d4f70/tachiyomi-es.lectormonline-v1.6.7.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lectormonline/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.lectormonline-v1.6.6.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/93d4f70/tachiyomi-es.lectormonline-v1.6.7.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106006",
-        "versionName": "1.6.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -1474,13 +1474,13 @@
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/f996525/tachiyomi-es.mangacrab-v1.6.28.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/93d4f70/tachiyomi-es.mangacrab-v1.6.29.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangacrab/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/f996525/tachiyomi-es.mangacrab-v1.6.28.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/93d4f70/tachiyomi-es.mangacrab-v1.6.29.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106028",
-        "versionName": "1.6.28",
+        "versionCode": "106029",
+        "versionName": "1.6.29",
         "contentWarning": "CONTENT_WARNING_SAFE",
         "sources": [
           {
@@ -2387,14 +2387,14 @@
         "name": "Submanhwa",
         "packageName": "eu.kanade.tachiyomi.extension.es.submanhwa",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.submanhwa-v1.6.5.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/93d4f70/tachiyomi-es.submanhwa-v1.6.6.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/submanhwa/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.submanhwa-v1.6.5.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/93d4f70/tachiyomi-es.submanhwa-v1.6.6.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106005",
-        "versionName": "1.6.5",
-        "contentWarning": "CONTENT_WARNING_NSFW",
+        "versionCode": "106006",
+        "versionName": "1.6.6",
+        "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
             "id": "1136717301008230074",
@@ -2555,13 +2555,13 @@
         "name": "TopComicPorno.net",
         "packageName": "eu.kanade.tachiyomi.extension.es.topcomicpornonet",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.topcomicpornonet-v1.6.65.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/93d4f70/tachiyomi-es.topcomicpornonet-v1.6.66.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/topcomicpornonet/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.topcomicpornonet-v1.6.65.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/93d4f70/tachiyomi-es.topcomicpornonet-v1.6.66.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106065",
-        "versionName": "1.6.65",
+        "versionCode": "106066",
+        "versionName": "1.6.66",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
