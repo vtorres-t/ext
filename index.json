@@ -1474,9 +1474,9 @@
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/bbc4ad6/tachiyomi-es.mangacrab-v1.6.30.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/7c32cb9/tachiyomi-es.mangacrab-v1.6.30.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangacrab/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/bbc4ad6/tachiyomi-es.mangacrab-v1.6.30.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/7c32cb9/tachiyomi-es.mangacrab-v1.6.30.jar"
         },
         "extensionLib": "1.6",
         "versionCode": "106030",
