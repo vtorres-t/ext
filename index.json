@@ -991,13 +991,13 @@
         "name": "Ikuhentai",
         "packageName": "eu.kanade.tachiyomi.extension.es.ikuhentai",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.ikuhentai-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/7e8dc9a/tachiyomi-es.ikuhentai-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ikuhentai/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.ikuhentai-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/7e8dc9a/tachiyomi-es.ikuhentai-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -2471,13 +2471,13 @@
         "name": "TMOHentai (unoriginal)",
         "packageName": "eu.kanade.tachiyomi.extension.es.tmohentaiunoriginal",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.tmohentaiunoriginal-v1.6.2.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/7e8dc9a/tachiyomi-es.tmohentaiunoriginal-v1.6.3.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/tmohentaiunoriginal/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/0459c0b/tachiyomi-es.tmohentaiunoriginal-v1.6.2.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/7e8dc9a/tachiyomi-es.tmohentaiunoriginal-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
