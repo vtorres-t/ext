@@ -928,13 +928,13 @@
         "name": "Ikigai Mangas",
         "packageName": "eu.kanade.tachiyomi.extension.es.ikigaimangas",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/53936e8/tachiyomi-es.ikigaimangas-v1.6.46.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/39fd90a/tachiyomi-es.ikigaimangas-v1.6.47.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/ikigaimangas/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/53936e8/tachiyomi-es.ikigaimangas-v1.6.46.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/39fd90a/tachiyomi-es.ikigaimangas-v1.6.47.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106046",
-        "versionName": "1.6.46",
+        "versionCode": "106047",
+        "versionName": "1.6.47",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
