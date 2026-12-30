@@ -1477,6 +1477,27 @@
         ]
       },
       {
+        "name": "Lolivault",
+        "packageName": "eu.kanade.tachiyomi.extension.es.lolivault",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/ea91c0d/tachiyomi-es.lolivault-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lolivault/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/ea91c0d/tachiyomi-es.lolivault-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1420213267345607410",
+            "name": "Lolivault",
+            "language": "es",
+            "homeUrl": "https://lector.lolivault.net"
+          }
+        ]
+      },
+      {
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
@@ -1557,6 +1578,27 @@
             "name": "Manga Mukai",
             "language": "es",
             "homeUrl": "https://mangamukai.com"
+          }
+        ]
+      },
+      {
+        "name": "Mangas.in",
+        "packageName": "eu.kanade.tachiyomi.extension.es.mangasin",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/ea91c0d/tachiyomi-es.mangasin-v1.6.7.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/mangasin/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/ea91c0d/tachiyomi-es.mangasin-v1.6.7.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106007",
+        "versionName": "1.6.7",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "3344386250058668105",
+            "name": "Mangas.in",
+            "language": "es",
+            "homeUrl": "https://m440.in"
           }
         ]
       },
@@ -2086,6 +2128,27 @@
             "name": "Plot Twist No Fansub",
             "language": "es",
             "homeUrl": "https://plotnofansub.com"
+          }
+        ]
+      },
+      {
+        "name": "Pzykosis666HFansub",
+        "packageName": "eu.kanade.tachiyomi.extension.es.pzykosis666hfansub",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/ea91c0d/tachiyomi-es.pzykosis666hfansub-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/lib-multisrc/foolslide/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/ea91c0d/tachiyomi-es.pzykosis666hfansub-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "6241339222563280170",
+            "name": "Pzykosis666HFansub",
+            "language": "es",
+            "homeUrl": "https://lector.pzykosis666hfansub.com"
           }
         ]
       },
