@@ -205,27 +205,6 @@
         ]
       },
       {
-        "name": "AnzManga",
-        "packageName": "eu.kanade.tachiyomi.extension.es.anzmanga",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.anzmanga-v1.6.4.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/anzmanga/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.anzmanga-v1.6.4.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106004",
-        "versionName": "1.6.4",
-        "contentWarning": "CONTENT_WARNING_SAFE",
-        "sources": [
-          {
-            "id": "7374498796507972405",
-            "name": "AnzManga",
-            "language": "es",
-            "homeUrl": "https://www.anzmanga25.com"
-          }
-        ]
-      },
-      {
         "name": "ApollComics",
         "packageName": "eu.kanade.tachiyomi.extension.es.apollcomics",
         "resources": {
@@ -390,27 +369,6 @@
             "name": "Capibara Comic",
             "language": "es",
             "homeUrl": "https://capibaracomic.com"
-          }
-        ]
-      },
-      {
-        "name": "Capibara Comics (ComicFury)",
-        "packageName": "eu.kanade.tachiyomi.extension.es.capibaracomics",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.capibaracomics-v1.6.0.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/capibaracomics/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.capibaracomics-v1.6.0.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106000",
-        "versionName": "1.6.0",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "1175840686973077670",
-            "name": "Capibara Comics (ComicFury)",
-            "language": "es",
-            "homeUrl": "https://capibaracomics.thecomicseries.com"
           }
         ]
       },
@@ -700,27 +658,6 @@
         ]
       },
       {
-        "name": "Dynasty",
-        "packageName": "eu.kanade.tachiyomi.extension.es.dynasty",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.dynasty-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/dynasty/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.dynasty-v1.6.2.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "1788469981763672104",
-            "name": "Dynasty",
-            "language": "es",
-            "homeUrl": "https://manhuako.net"
-          }
-        ]
-      },
-      {
         "name": "EchoManga",
         "packageName": "eu.kanade.tachiyomi.extension.es.echomanga",
         "resources": {
@@ -969,6 +906,27 @@
             "name": "HOMOcdrs",
             "language": "es",
             "homeUrl": "https://hmcdrscan.site"
+          }
+        ]
+      },
+      {
+        "name": "House Of Otakus",
+        "packageName": "eu.kanade.tachiyomi.extension.es.houseofotakus",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/dfcfcad/tachiyomi-es.houseofotakus-v1.6.69.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/houseofotakus/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/dfcfcad/tachiyomi-es.houseofotakus-v1.6.69.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1968531533450563052",
+            "name": "House Of Otakus",
+            "language": "es",
+            "homeUrl": "https://houseofotakusv2.xyz"
           }
         ]
       },
@@ -1498,6 +1456,27 @@
         ]
       },
       {
+        "name": "Lolivault",
+        "packageName": "eu.kanade.tachiyomi.extension.es.lolivault",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/dfcfcad/tachiyomi-es.lolivault-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/lolivault/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/dfcfcad/tachiyomi-es.lolivault-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "1420213267345607410",
+            "name": "Lolivault",
+            "language": "es",
+            "homeUrl": "https://lector.lolivault.net"
+          }
+        ]
+      },
+      {
         "name": "Manga Crab",
         "packageName": "eu.kanade.tachiyomi.extension.es.mangacrab",
         "resources": {
@@ -1985,6 +1964,27 @@
         ]
       },
       {
+        "name": "Nora no Fansub",
+        "packageName": "eu.kanade.tachiyomi.extension.es.noranofansub",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/dfcfcad/tachiyomi-es.noranofansub-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/noranofansub/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/dfcfcad/tachiyomi-es.noranofansub-v1.6.8.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7799054035626535709",
+            "name": "Nora no Fansub",
+            "language": "es",
+            "homeUrl": "https://www.noranofansub.com"
+          }
+        ]
+      },
+      {
         "name": "Novelas Chafas",
         "packageName": "eu.kanade.tachiyomi.extension.es.novelaschafas",
         "resources": {
@@ -2111,23 +2111,23 @@
         ]
       },
       {
-        "name": "Plot Twist No Fansub",
-        "packageName": "eu.kanade.tachiyomi.extension.es.plottwistnofansub",
+        "name": "Pzykosis666HFansub",
+        "packageName": "eu.kanade.tachiyomi.extension.es.pzykosis666hfansub",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/84e0786/tachiyomi-es.plottwistnofansub-v1.6.1.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/plottwistnofansub/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/84e0786/tachiyomi-es.plottwistnofansub-v1.6.1.jar"
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/dfcfcad/tachiyomi-es.pzykosis666hfansub-v1.6.8.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/lib-multisrc/foolslide/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/dfcfcad/tachiyomi-es.pzykosis666hfansub-v1.6.8.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106001",
-        "versionName": "1.6.1",
-        "contentWarning": "CONTENT_WARNING_MIXED",
+        "versionCode": "106008",
+        "versionName": "1.6.8",
+        "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
-            "id": "6935004473807791201",
-            "name": "Plot Twist No Fansub",
+            "id": "6241339222563280170",
+            "name": "Pzykosis666HFansub",
             "language": "es",
-            "homeUrl": "https://plotnofansub.com"
+            "homeUrl": "https://lector.pzykosis666hfansub.com"
           }
         ]
       },
