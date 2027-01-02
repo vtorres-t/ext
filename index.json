@@ -205,6 +205,27 @@
         ]
       },
       {
+        "name": "AnzManga",
+        "packageName": "eu.kanade.tachiyomi.extension.es.anzmanga",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.anzmanga-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/anzmanga/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.anzmanga-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "7374498796507972405",
+            "name": "AnzManga",
+            "language": "es",
+            "homeUrl": "https://www.anzmanga25.com"
+          }
+        ]
+      },
+      {
         "name": "ApollComics",
         "packageName": "eu.kanade.tachiyomi.extension.es.apollcomics",
         "resources": {
@@ -373,6 +394,27 @@
         ]
       },
       {
+        "name": "Capibara Comics (ComicFury)",
+        "packageName": "eu.kanade.tachiyomi.extension.es.capibaracomics",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.capibaracomics-v1.6.0.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/capibaracomics/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.capibaracomics-v1.6.0.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106000",
+        "versionName": "1.6.0",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1175840686973077670",
+            "name": "Capibara Comics (ComicFury)",
+            "language": "es",
+            "homeUrl": "https://capibaracomics.thecomicseries.com"
+          }
+        ]
+      },
+      {
         "name": "CapibaraTraductor",
         "packageName": "eu.kanade.tachiyomi.extension.es.capibaratraductor",
         "resources": {
@@ -409,13 +451,13 @@
         "name": "Catharsis World",
         "packageName": "eu.kanade.tachiyomi.extension.es.catharsisworld",
         "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/ce696b8/tachiyomi-es.catharsisworld-v1.6.18.apk",
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.catharsisworld-v1.6.19.apk",
           "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/catharsisworld/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/ce696b8/tachiyomi-es.catharsisworld-v1.6.18.jar"
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.catharsisworld-v1.6.19.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106018",
-        "versionName": "1.6.18",
+        "versionCode": "106019",
+        "versionName": "1.6.19",
         "contentWarning": "CONTENT_WARNING_MIXED",
         "sources": [
           {
@@ -654,6 +696,27 @@
             "name": "DragonTranslation.org",
             "language": "es",
             "homeUrl": "https://dragontranslation.org"
+          }
+        ]
+      },
+      {
+        "name": "Dynasty",
+        "packageName": "eu.kanade.tachiyomi.extension.es.dynasty",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.dynasty-v1.6.2.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/dynasty/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.dynasty-v1.6.2.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106002",
+        "versionName": "1.6.2",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1788469981763672104",
+            "name": "Dynasty",
+            "language": "es",
+            "homeUrl": "https://manhuako.net"
           }
         ]
       },
@@ -910,27 +973,6 @@
         ]
       },
       {
-        "name": "House Of Otakus",
-        "packageName": "eu.kanade.tachiyomi.extension.es.houseofotakus",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/694d4d8/tachiyomi-es.houseofotakus-v1.6.69.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/houseofotakus/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/694d4d8/tachiyomi-es.houseofotakus-v1.6.69.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106069",
-        "versionName": "1.6.69",
-        "contentWarning": "CONTENT_WARNING_MIXED",
-        "sources": [
-          {
-            "id": "1968531533450563052",
-            "name": "House Of Otakus",
-            "language": "es",
-            "homeUrl": "https://houseofotakusv2.xyz"
-          }
-        ]
-      },
-      {
         "name": "Ichijou Translations",
         "packageName": "eu.kanade.tachiyomi.extension.es.ichijou",
         "resources": {
@@ -1116,6 +1158,27 @@
             "name": "JenTranslation",
             "language": "es",
             "homeUrl": "https://jentranslation11.blogspot.com"
+          }
+        ]
+      },
+      {
+        "name": "Kazoku Den",
+        "packageName": "eu.kanade.tachiyomi.extension.es.kazokuden",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.kazokuden-v1.6.69.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/kazokuden/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.kazokuden-v1.6.69.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106069",
+        "versionName": "1.6.69",
+        "contentWarning": "CONTENT_WARNING_SAFE",
+        "sources": [
+          {
+            "id": "475788948976592183",
+            "name": "Kazoku Den",
+            "language": "es",
+            "homeUrl": "https://www.kazokuden.com"
           }
         ]
       },
@@ -1368,6 +1431,27 @@
             "name": "LeerMangaEsp",
             "language": "es",
             "homeUrl": "https://mangalect.org"
+          }
+        ]
+      },
+      {
+        "name": "LeerManhwas",
+        "packageName": "eu.kanade.tachiyomi.extension.es.leermanhwas",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.leermanhwas-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/leermanhwas/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.leermanhwas-v1.6.4.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "8701445043633550960",
+            "name": "LeerManhwas",
+            "language": "es",
+            "homeUrl": "https://leermanhwas.com"
           }
         ]
       },
@@ -1645,6 +1729,27 @@
             "name": "ManhwaShot",
             "language": "es",
             "homeUrl": "https://manhwashot.lat"
+          }
+        ]
+      },
+      {
+        "name": "ManhwaWeb",
+        "packageName": "eu.kanade.tachiyomi.extension.es.manhwaweb",
+        "resources": {
+          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.manhwaweb-v1.6.19.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/src/es/manhwaweb/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/4451ead/tachiyomi-es.manhwaweb-v1.6.19.jar"
+        },
+        "extensionLib": "1.6",
+        "versionCode": "106019",
+        "versionName": "1.6.19",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5943212552955476721",
+            "name": "ManhwaWeb",
+            "language": "es",
+            "homeUrl": "https://manhwaweb.com"
           }
         ]
       },
@@ -2023,27 +2128,6 @@
             "name": "Plot Twist No Fansub",
             "language": "es",
             "homeUrl": "https://plotnofansub.com"
-          }
-        ]
-      },
-      {
-        "name": "Pzykosis666HFansub",
-        "packageName": "eu.kanade.tachiyomi.extension.es.pzykosis666hfansub",
-        "resources": {
-          "apkUrl": "https://github.com/vtorres-t/ext/releases/download/ce696b8/tachiyomi-es.pzykosis666hfansub-v1.6.8.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/vtorres-t/extensions-source@main/lib-multisrc/foolslide/res/mipmap-xxxhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/vtorres-t/ext/releases/download/ce696b8/tachiyomi-es.pzykosis666hfansub-v1.6.8.jar"
-        },
-        "extensionLib": "1.6",
-        "versionCode": "106008",
-        "versionName": "1.6.8",
-        "contentWarning": "CONTENT_WARNING_NSFW",
-        "sources": [
-          {
-            "id": "6241339222563280170",
-            "name": "Pzykosis666HFansub",
-            "language": "es",
-            "homeUrl": "https://lector.pzykosis666hfansub.com"
           }
         ]
       },
